@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresentação Pessoal - Prova</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Rodrigo Ferreira Lima</h1>
+        <p>Estágiario em Segurança | Prova 26-09</p>
+    </header>
+
+    <main>
+        <section class="apresentacao">
+            <h2>Quem eu Sou</h2>
+            <div class="perfil">
+                <img id="imagem-representativa" src="rodrigolimaph.bmp" alt="Minha Imagem Representativa">
+                <p></p>
+            </div>
+        </section>
+
+        <section class="documentos">
+            <h2>Documentos Importantes</h2>
+            <ul>
+                <li>
+                    <strong>Chave Assimétrica (Pública):</strong>
+                    <a href="RODRIGO FERREIRA LIMA_0xAE16DBA6_public.asc" download>Download da Chave Pública</a>
+                </li>
+                <li>
+                    <strong>Currículo Completo:</strong>
+                    <a href="Curriculo.pdf" download>Download do Currículo (PDF)</a>
+                </li>
+                <strong>Assinatura Digital:</strong>
+                <a href="Curriculo.pdf.sig" download>Download da Assinatura Digital</a>
+            </li>
+            </ul>
+
+            <div class="seguranca">
+                <h3>Verificação de Integridade e Autenticidade do Currículo</h3>
+                <p>Para garantir que o currículo não foi alterado e foi emitido por mim, use as seguintes informações:</p>
+
+                <p><strong>Hash SHA-256 do Currículo:</strong></p>
+                <code id="hash-curriculo">[12795D04 3714A960 AC0629AC BC9699A5 1D551C3C C8023E59 F5B9C9EB
+                    765CD2C4]</code>
+                <button onclick="copiarHash()">Copiar Hash</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 | Prova de Segurança Digital para Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
